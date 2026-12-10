@@ -1,6 +1,6 @@
 with source as (
 
-    select 'TODO' -- TODO: reference the source you defined
+    select * from {{ source('payments', 'trx_export_v2') }}
 
 ),
 

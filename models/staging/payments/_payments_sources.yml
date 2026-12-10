@@ -1,0 +1,9 @@
+sources:
+  - name: payments
+    description: >
+      All payments data from the payment provider. This includes all transactions, refunds and chargebacks.
+    database: raw
+    schema: payments
+    tables:
+      - name: trx_export_v2
+        description: One row per transaction. Incrementally loaded every night. Timestamps are in UTC.
