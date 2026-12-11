@@ -17,7 +17,6 @@ Open `models/staging/payments/stg_payments__transactions.sql`, and replace the T
 <details>
 <summary>Solution (click to expand)</summary>
 
-```sql
 with source as (
 
     select * from {{ source('payments', 'trx_export_v2') }}
