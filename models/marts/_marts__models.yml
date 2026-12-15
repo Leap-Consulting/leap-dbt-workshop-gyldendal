@@ -1,17 +1,15 @@
 models:
   - name: fct_orders
-    description: "TODO" # TODO: add a model description here
+    description: "Oversigt over alle ordrer" 
     columns:
       - name: order_id
-        description: "TODO" # TODO: describe the order_id column here
+        description: "Unik identifikator for ordren" 
         data_tests:
           - unique
           - not_null
       - name: ordered_at
-        #description: "optionally add a description to this column"
+        description: "Dato og klokkeslæt for, hvorledes ordren blev placeret" 
       - name: status
-        #description: "optionally add a description to this column"
+        description: "Status for ordren" 
       - name: amount_paid_dkk
-        #description: "optionally add a description to this column"
-
-  # if you feel like it, you can also add some descriptions to dim_customers!
+        description: "Beløb betalt i Dansk Krone" 
