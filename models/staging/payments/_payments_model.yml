@@ -1,0 +1,11 @@
+models :
+    - name: stg_payments_transactions
+      columns:
+        - name: transaction_id
+          data_tests:
+            - not_null
+            - unique
+        - name: payment_method
+          data_tests:
+            - accepted_values:
+                values: ['mobilepay', 'invoice', 'gift_card','dankort']
