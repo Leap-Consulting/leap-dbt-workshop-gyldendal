@@ -1,2 +1,4 @@
 # Packages are installed with `dbt deps`. You add dbt_utils here in the bonus exercises.
-packages: []
+packages:
+  - package: dbt-labs/dbt_utils
+    version: [">=1.3.0", "<2.0.0"]
