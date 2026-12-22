@@ -10,6 +10,6 @@ models:
       - name: ordered_at
         description: "Dato og klokkeslæt for, hvorledes ordren blev placeret" 
       - name: status
-        description: "Status for ordren" 
+        description: '{{doc("order_status")}}'
       - name: amount_paid_dkk
         description: "Beløb betalt i Dansk Krone" 

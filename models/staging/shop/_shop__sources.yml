@@ -5,6 +5,11 @@ sources:
       and the book club.
     database: raw
     schema: shop
+    config:
+      loaded_at_field: _loaded_at
+      freshness:
+        warn_after: {count: 36, period: minute}
+        error_after: {count: 72, period: minute}
     tables:
       - name: imprints
         description: One row per imprint. Fully reloaded every night.

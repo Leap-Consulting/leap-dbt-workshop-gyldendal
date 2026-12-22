@@ -19,7 +19,13 @@ models:
         data_tests:
           - unique
           - not_null
-
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_shop__customers')
+                field: customer_id
+              config:
+                severity: warn # Der mangler en kunde til en ordre. Dette kan skyldes at kunden er slettet, eller at der er fejl i dataene.
   - name: stg_shop__orders
     columns:
       - name: order_id
@@ -31,3 +37,5 @@ models:
           - accepted_values:
               arguments:
                 values: ['placed', 'shipped', 'delivered', 'cancelled']
+
+        

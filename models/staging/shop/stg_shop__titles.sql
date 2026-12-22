@@ -18,7 +18,7 @@ renamed as (
         updated_ts as updated_at,
         _loaded_at,
         replace(isbn, '-', '') as isbn,
-        price_ore / 100 as price_dkk,
+        {{ ore_to_dkk('price_ore') }} as price_dkk,
         in_print_flag = 'Y' as is_in_print
 
     from source
