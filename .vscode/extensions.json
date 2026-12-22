@@ -1,5 +1,6 @@
 {
     "recommendations": [
-        "innoverio.vscode-dbt-power-user"
+        "innoverio.vscode-dbt-power-user",
+        "sqlfluff.vscode-sqlfluff"
     ]
 }

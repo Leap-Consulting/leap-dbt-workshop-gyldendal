@@ -16,3 +16,8 @@ models:
   publisher_example:
     marts:
       +materialized: table
+seeds:
+  publisher_example:
+    danish_holidays:
+      +column_types:
+        holiday_date: date
